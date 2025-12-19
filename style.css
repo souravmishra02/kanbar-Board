@@ -1,0 +1,69 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+:root{
+    --bg-color: black;
+    --primary-text-color:rgba(255, 255, 255, 0.684);
+    --nav-padding: 15px 30px;
+    --section-padding: 16px 30px;
+    --bg-button-color:  rgb(255, 247, 6);
+}
+body{
+    background-color: var(--bg-color);
+    color: var(--primary-text-color);
+}
+nav{
+    padding: var(--nav-padding);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav button{
+    background-color: var(--bg-button-color);
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    height: 30px;
+    width: 100px;
+
+
+
+}
+main{
+    height: 100%;
+}
+
+section{
+ padding: var(--section-padding);
+ display: flex;
+ justify-content: space-between; 
+ height: 100%;
+
+
+}
+section .task-column{
+    outline-style: dashed;
+    border-color: aqua;
+    width: 380px;
+    background-color: rgba(52, 49, 49, 0.418) ;
+
+
+}
+.heading{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--section-padding);
+
+}
