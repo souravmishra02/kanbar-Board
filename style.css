@@ -67,3 +67,28 @@ section .task-column{
     padding: var(--section-padding);
 
 }
+.task{
+    background-color: #383838;
+    margin: 10px;
+    color: white;
+    border-radius: 14px;
+    height: 80px;
+
+
+}
+.task h2, p{
+    margin-left: 15px;
+}
+.task button{
+    margin-left: 280px;
+    border-radius: 5px;
+    border: #383838;
+    cursor: pointer;
+    background-color: rgb(230, 71, 71);
+    height: 20px;
+    width: 60px;
+    color: white;
+}
+.task p{
+    margin-top: 2px;
+}
